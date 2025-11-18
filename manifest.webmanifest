@@ -1,0 +1,101 @@
+{
+  "id": "/",
+  "name": "Stories Map",
+  "short_name": "Stories",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#0b5fff",
+  "description": "Aplikasi untuk berbagi cerita dengan peta interaktif. Jelajahi dan bagikan pengalaman Anda dari seluruh dunia.",
+  "icons": [
+    {
+      "src": "/images/logo.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/images/logo.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "/images/logo.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/images/logo.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "/images/logo.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "Halaman Beranda"
+    },
+    {
+      "src": "/images/logo.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "Halaman Peta"
+    },
+    {
+      "src": "/images/logo.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "form_factor": "wide",
+      "label": "Halaman Beranda Desktop"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Lihat Peta",
+      "short_name": "Peta",
+      "description": "Lihat peta dengan semua cerita",
+      "url": "/#/map",
+      "icons": [
+        {
+          "src": "/images/logo.png",
+          "sizes": "512x512",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "Tambah Cerita",
+      "short_name": "Tambah",
+      "description": "Tambahkan cerita baru",
+      "url": "/#/add-story",
+      "icons": [
+        {
+          "src": "/images/logo.png",
+          "sizes": "512x512",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "Cerita Tersimpan",
+      "short_name": "Tersimpan",
+      "description": "Lihat cerita yang tersimpan",
+      "url": "/#/saved",
+      "icons": [
+        {
+          "src": "/images/logo.png",
+          "sizes": "512x512",
+          "type": "image/png"
+        }
+      ]
+    }
+  ]
+}
